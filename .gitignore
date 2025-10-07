@@ -1,0 +1,11 @@
+.DS_Store
+public/.DS_Store
+logs/*
+config.edn
+/public/js/
+/.shadow-cljs/
+/.cpcache
+/node_modules
+/.nrepl-port
+/.store/
+/.clj-kondo/.cache

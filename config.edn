@@ -1,0 +1,8 @@
+{:server/env        :dev
+ :server/port       7999
+ :mongo/admin-db    "admin"
+ :mongo/user        ""
+ :mongo/pwd         ""
+ :mongo/host        "127.0.0.1"
+ :mongo/db-name     "progenDojo"
+ :frontend/active?  true}
